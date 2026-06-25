@@ -1,4 +1,4 @@
-# 🧠 Operator Skills
+# Operator Skills
 
 **11 installable Claude Skills that turn your AI agent into an expert business operator.**
 
